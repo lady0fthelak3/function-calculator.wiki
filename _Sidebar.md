@@ -1,22 +1,14 @@
-SRS Navigation
-* [Home](#software-requirements-specification-srs)
-* [1. Overview & Scope](#1-project-overview--scope)
-* [2. Functional Branch](#2-functional-requirements-branch)
-  * [Business (BR)](#21-business-requirements-br)
-  * [User (UR)](#22-user-requirements-ur--use-case-mapping)
-  * [Functional (FR)](#23-functional-requirements-fr)
-  * [System (SR)](#24-system-requirements-sr)
-* [3. Non-Functional Branch](#3-non-functional-requirements-branch)
-  * [Business Rules (BRULE)](#31-business-rules--domain-rules-brule)
-  * [Quality Attributes (QA)](#32-quality-attributes-qa)
-  * [External Interfaces (EI)](#33-external-interfaces-ei)
-  * [Constraints (CON)](#34-constraints-con)
-* [4. RTM](#4-requirements-traceability-matrix-rtm)
-* [Author & Reports](#document-metadata--project-documentation)
+**SRS Documentation**
+* [[Home]]
+* [[1. Purpose]]
+* [[2. Overall Description]]
+* [[3. Functional Requirements]]
+* [[4. Non-Functional Requirements]]
+* [[5. RTM]]
 
-Waterfall Project
+**Waterfall Project**
 * [Milestones](../milestones)
 * [Issues](../issues)
 * [Pull Requests](../pulls)
-* [Reports (docs/)](../tree/main/docs)
-* [Diagrams (charts/)](../tree/main/charts)
+* [Reports (`docs/`)](../tree/main/docs)
+* [Diagrams (`charts/`)](../tree/main/charts)
