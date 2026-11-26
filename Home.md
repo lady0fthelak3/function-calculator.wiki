@@ -18,6 +18,6 @@ A standalone C++ Windows console application that computes values of a piecewise
 
 ### Source Files
 * Author: Polina Kuzovlieva, Group KN-226e, NTU “KhPI”
-* Methodology: Waterfall 
+* Lifecycle Model: Waterfall 
 * SRS Markdown Source: [docs/SRS.md](../blob/main/docs/SRS.md)
 * Laboratory Reports (Labs № 1–5): [docs/](../tree/main/docs)
