@@ -11,7 +11,7 @@ A standalone C++ Windows console application that computes values of a piecewise
 | [[1. Purpose]] | Definitions, system overview, target formula, and references |
 | [[2. Overall Description]] | Product perspective, capabilities, usage examples, user characteristics, and assumptions |
 | [[3. Functional Requirements]] | Business (BR), User (UR), and Functional (FR) requirements |
-| [[4. Non-Functional Requirements]] | Domain Rules (BRULE), Quality Attributes (QA), External Interfaces (EI), System Requirements (SR), and Constraints (CON) |
+| [[4. Non‐Functional Requirements]] | Domain Rules (BRULE), Quality Attributes (QA), External Interfaces (EI), System Requirements (SR), and Constraints (CON) |
 | [[5. RTM]] | Requirements Traceability Matrix mapped to Waterfall milestones and Issues |
 
 ---
