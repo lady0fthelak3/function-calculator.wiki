@@ -91,5 +91,6 @@ $$y = \begin{cases} 13 - \prod_{i=4}^{n-3}(i + x), & x < 0 \\ \prod_{j=1}^{n}\su
 ### Document Metadata & Project Documentation
 * Author: Polina Kuzovlieva, Group KN-226e, Department of Software Engineering and Management Information Technologies, NTU “KhPI”
 * Methodology: Wiegers Requirements Taxonomy | Waterfall (Version 1.0, November 2026)
-* Source Code Repository: [function-calculator](https://github.com)
-* Laboratory Reports (Labs № 1–5): Located in the [docs/](https://github.com) directory of the repository
+* Source Code Repository: [lady0fthelak3/function-calculator](..)
+* Laboratory Reports (Labs № 1–5): Located in the [docs/](../tree/main/docs) directory
+* UML & UX Diagrams: Located in the [charts/](../tree/main/charts) directory
