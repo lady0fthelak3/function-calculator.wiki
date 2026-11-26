@@ -4,7 +4,7 @@
 * [[2. Overall Description]]
 * [[3. Functional Requirements]]
 * [[4. Non‐Functional Requirements]]
-* [[5. RTM]]
+* [[5. Requirements Traceability Matrix (RTM)]]
 
 
 **Waterfall Project**
